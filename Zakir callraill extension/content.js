@@ -40,7 +40,7 @@ document.addEventListener("click", (event) => {
         const parsedData = parseFormData(rawData);
 
         const leadValueEl = document.querySelector('input[placeholder="Value"], input[type="text"]');
-        const LeadValue = leadValueEl ? Number(leadValueEl.value) : 0;
+        const LeadValue = leadValueEl ? Number(leadValueEl.value.replace(/,/g, '')) : 0;
 
         parsedData.LeadValue = LeadValue;
 
